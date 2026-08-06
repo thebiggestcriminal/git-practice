@@ -60,3 +60,23 @@ body {
     margin-top: 30px;
     font-size: 14px;
 }
+
+#main-title {
+    color: darkblue;
+    font-size: 40px;
+}
+
+#profile-photo {
+    box-shadow: 0 0 10px gray;
+}
+
+#footer {
+    color: gray;
+    font-size: 20px;
+}
+
+.button:hover {
+    background-color: deepskyblue;
+    color: white;
+    cursor: pointer;
+}
